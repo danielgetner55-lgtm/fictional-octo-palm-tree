@@ -1,10 +1,12 @@
 #EXTM3U
 
 # RO STREAM TV
-# CATEGORIE: STIRI
-# CATEGORIE: GENERALISTE
-# CATEGORIE: FILME
-# CATEGORIE: SPORT
-# CATEGORIE: MUZICA
-# CATEGORIE: COPII
-# CATEGORIE: CULTURA
+
+#EXTINF:-1 tvg-name="TVR 1" group-title="GENERALISTE",TVR 1
+#EXTINF:-1 tvg-name="TVR 2" group-title="GENERALISTE",TVR 2
+
+#EXTINF:-1 tvg-name="Digi24" group-title="STIRI",Digi24
+
+#EXTINF:-1 tvg-name="TVR Cultural" group-title="CULTURA",TVR Cultural
+
+#EXTINF:-1 tvg-name="TVR Sport" group-title="SPORT",TVR Sport
